@@ -1,0 +1,20 @@
+{
+  "name": "colormix-solver",
+  "version": "1.0.0",
+  "description": "Playwright tool tự pha màu đạt 100% trên trang Colormatching",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.66.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
