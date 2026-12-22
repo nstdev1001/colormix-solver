@@ -1,6 +1,6 @@
 {
   "name": "colormix-solver",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Playwright tool tự pha màu đạt 100% trên trang Colormatching",
   "main": "index.js",
   "scripts": {
